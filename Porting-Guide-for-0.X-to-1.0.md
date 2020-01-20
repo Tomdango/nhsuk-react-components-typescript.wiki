@@ -103,3 +103,90 @@ const NewCheckboxes = () => (
     </>
 );
 
+### Details
+
+The Details component has been split into two components: `Details.Summary` and `Details.Text`. This replaces the `title` prop for something more appropriate (as `<summary>` tags are in use).
+
+```jsx
+import { Details } from "nhsuk-react-components";
+
+const OldDetails = () => (
+    <Details title="How do I find a GP?">
+       <p>You find a GP by...</p>
+    </Details>
+);
+
+const NewDetails = () => (
+    <Details>
+        <Details.Summary>How do I find a GP?</Details.Summary>
+        <Details.Text>
+            <p>You find a GP by...</p>
+        </Details.Text>
+    </Details>
+);
+```
+
+### DoDontList
+
+The `DoDontList.Do` and `DoDontList.Dont` components have been removed in favour of a single `DoDontList.Item` component. The `DoDontList.Item` will automatically infer the type of list from the `DoDontList` component. If you need to directly override the type of a `DoDontList.Item` you can supply a `listItemType` prop to the `DoDontList.Item` component.
+
+```jsx
+import { DoDontList } from "nhsuk-react-components";
+
+const OldDoDontList = () => (
+    <>
+        <DoDontList type="tick">
+            <DoDontList.Do>This</DoDontList.Do>
+            <DoDontList.Do>That</DoDontList.Do>
+        </DoDontList>
+        <DoDontList type="cross">
+            <DoDontList.Dont>This</DoDontList.Dont>
+            <DoDontList.Dont>That</DoDontList.Dont>
+        </DoDontList>
+    </>
+);
+
+const NewDoDontList = () => (
+    <>
+        <DoDontList type="do">
+            <DoDontList.Item>This</DoDontList.Item>
+            <DoDontList.Item>That</DoDontList.Item>
+        </DoDontList>
+        <DoDontList type="dont">
+            <DoDontList.Item>This</DoDontList.Item>
+            <DoDontList.Item>That</DoDontList.Item>
+        </DoDontList>
+    </>
+);
+```
+
+### ErrorSummary
+
+The ErrorSummary component has been split up into four sub-components: `ErrorSummary.Title`, `ErrorSummary.Body`, `ErrorSummary.List` and `ErrorSummary.Item`. The first two directly replace the `title` and `description` props originally supplied to the `ErrorSummary` component.
+
+```jsx
+import { ErrorSummary } from "nhsuk-react-components";
+
+const OldErrorSummary = () => (
+    <ErrorSummary 
+        title="ErrorSummary Title"
+        description="There are a number of errors in the following form. Please correct them before continuing."
+    >
+        <ErrorSummary.Item>Error 1</ErrorSummary.Item>
+        <ErrorSummary.Item>Error 2</ErrorSummary.Item>
+    </ErrorSummary>
+);
+
+const NewErrorSummary = () => (
+    <ErrorSummary>
+        <ErrorSummary.Title>ErrorSummary Title</ErrorSummary.Title>
+        <ErrorSummary.Body>
+            <p>There are a number of errors in the following form. Please correct them before continuing.</p>
+            <ErrorSummary.List>
+                <ErrorSummary.Item>Error 1</ErrorSummary.Item>
+                <ErrorSummary.Item>Error 2</ErrorSummary.Item>
+            </ErrorSummary.List>
+        </ErrorSummary.Body>
+    </ErrorSummary>
+);
+```
