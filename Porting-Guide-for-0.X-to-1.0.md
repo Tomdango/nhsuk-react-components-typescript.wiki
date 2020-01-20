@@ -1,6 +1,6 @@
 **NOTE:** There are some key changes between the 0.x.x releases and the 1.0.0 release. This document is designed to show all of the changes, but it may not be comprehensive. It will be a working document, and any issues encountered will be added to this document.
 
-If you are having issues implementing or porting a certain component and need help, feel free to message me on the NHS Service Manual Slack, or email me directly at thomas.judd-cooper1@nhs.net.
+If you are having issues implementing or porting a certain component and need help, feel free to message me on the [NHS Service Manual Slack](https://join.slack.com/t/nhs-service-manual/shared_invite/enQtNTIyOTEyNjU3NDkyLTk4NDQ3YzkwYzk1Njk5YjAxYTI5YTVkZmUxMGQ0ZjA3NjMyM2ZkNjBlMWMxODVjZjYzNzg1ZmU4MWY1NmE2YzE), or email me directly at thomas.judd-cooper1@nhs.net.
 
 # Styles
 
