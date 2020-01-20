@@ -14,6 +14,11 @@ If you have used sass imports for each component, you can easily switch the impo
 # 0.x Versions
 @import "~nhsuk-react-components/styles/action-link";
 
+
+
 # 1.x Versions
+# Make sure you've imported the all.scss stylesheet - you only need to do this once.
+# @import "~nhsuk-frontend/packages/core/all.scss";
+
 @import "~nhsuk-frontend/packages/components/action-link/action-link";
 ```
