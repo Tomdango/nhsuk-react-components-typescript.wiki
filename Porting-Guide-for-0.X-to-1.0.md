@@ -10,7 +10,7 @@ Because of this, there is no longer a direct dependency on the `nhsuk-frontend` 
 
 If you have used sass imports for each component, you can easily switch the imports to use the `nhsuk-frontend` package.
 
-```sass
+```scss
 # 0.x Versions
 @import "~nhsuk-react-components/styles/action-link";
 
