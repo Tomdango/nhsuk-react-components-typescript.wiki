@@ -102,6 +102,7 @@ const NewCheckboxes = () => (
     </Checkboxes>
     </>
 );
+```
 
 ### Details
 
