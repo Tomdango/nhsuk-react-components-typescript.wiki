@@ -61,3 +61,43 @@ const NewCareCard = () => (
     </CareCard>
 );
 ```
+
+### Checkboxes
+
+The checkboxes are no longer coupled with the Form component, and can now operate completely independently. As such, direct imports will need to be updated.
+
+```jsx
+// Old
+import { Checkboxes } from "nhsuk-react-components/lib/form";
+
+// New
+import { Checkboxes } from "nhsuk-react-components/lib/checkboxes";
+```
+
+The `label` and `hint` props have been removed from the `Checkboxes` element. It is recommended to use the `Hint` and `Label` components directly around or inside the component instead, as it grants more control over each element. The previous implementation of the `label` and `hint` worked by doing this behind the scenes.
+
+```jsx
+import { Checkboxes, Hint, Label } from "nhsuk-react-components";
+
+// Old
+const OldCheckboxes = () => (
+    <Checkboxes label="Checkboxes Label" hint="Checkboxes Hint">
+        <Checkboxes.Box>1</Checkboxes.Box>
+        <Checkboxes.Box>2</Checkboxes.Box>
+        <Checkboxes.Box>3</Checkboxes.Box>
+    </Checkboxes>
+);
+
+// New
+const NewCheckboxes = () => ( 
+    <>
+    <Label>Checkboxes Label</Label>
+    <Hint>Checkboxes Hint</Hint>
+    <Checkboxes>
+        <Checkboxes.Box>1</Checkboxes.Box>
+        <Checkboxes.Box>2</Checkboxes.Box>
+        <Checkboxes.Box>3</Checkboxes.Box>
+    </Checkboxes>
+    </>
+);
+
