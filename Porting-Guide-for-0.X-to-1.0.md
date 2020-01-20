@@ -1,4 +1,6 @@
-There are some key changes between the 0.x.x releases and the 1.0.0 release.
+**NOTE:** There are some key changes between the 0.x.x releases and the 1.0.0 release. This document is designed to show all of the changes, but it may not be comprehensive. It will be a working document, and any issues encountered will be added to this document.
+
+If you are having issues implementing or porting a certain component and need help, feel free to message me on the NHS Service Manual Slack, or email me directly at thomas.judd-cooper1@nhs.net.
 
 # Styles
 
