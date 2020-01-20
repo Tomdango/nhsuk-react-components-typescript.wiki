@@ -22,3 +22,42 @@ If you have used sass imports for each component, you can easily switch the impo
 
 @import "~nhsuk-frontend/packages/components/action-link/action-link";
 ```
+
+## Components
+
+### ActionLink
+
+The `openInNewWindow` prop has been removed in favour of the standard `target="_blank"` property supplied to anchor elements.
+
+### Breadcrumb
+
+The `ariaLabel` prop has been removed in favour of supplying the `aria-label` prop directly to the `Breadcrumb` element. The `aria-label` property also now has a default value of `"Breadcrumb"`.
+
+#### Breadcrumb.Back
+
+The Breadcrumb element now has a `Back` sub-component, implementing the mobile-only backlink used for smaller viewports in the Breadcrumb element.
+
+### CareCard
+
+The CareCard element has been split into two more components, offering greater control over the individual components within the CareCard. These are `CareCard.Heading` and `CareCard.Content`.
+
+#### CareCard.Heading and CareCard.Content
+
+```jsx
+import { CareCard } from "nhsuk-react-components";
+
+const OldCareCard = () => (
+    <CareCard type="non-urgent" heading="CareCard Heading">
+        <p>CareCard Content</p>
+    </CareCard>
+);
+
+const NewCareCard = () => (
+    <CareCard type="non-urgent">
+        <CareCard.Heading>CareCard Heading</CareCard.Heading>
+        <CareCard.Content>
+            <p>CareCard Content</p>
+        </CareCard.Content>
+    </CareCard>
+);
+```
